@@ -20,7 +20,9 @@ export default {
   },
 };
 
-const Template = (args) => <ThreadItem {...args} />;
+function Template(args) {
+  return <ThreadItem {...args} />;
+}
 
 export const Default = Template.bind({});
 Default.args = {

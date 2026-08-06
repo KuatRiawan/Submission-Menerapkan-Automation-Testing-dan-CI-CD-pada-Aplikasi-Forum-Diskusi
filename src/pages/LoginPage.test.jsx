@@ -1,5 +1,7 @@
 import React from 'react';
-import { describe, it, expect, vi } from 'vitest';
+import {
+  describe, it, expect, vi,
+} from 'vitest';
 import { render, screen } from '@testing-library/react';
 import userEvent from '@testing-library/user-event';
 import { MemoryRouter } from 'react-router-dom';
@@ -30,7 +32,7 @@ describe('LoginPage component', () => {
     render(
       <MemoryRouter>
         <LoginPage />
-      </MemoryRouter>
+      </MemoryRouter>,
     );
     const emailInput = screen.getByPlaceholderText('nama@email.com');
 
@@ -47,7 +49,7 @@ describe('LoginPage component', () => {
     render(
       <MemoryRouter>
         <LoginPage />
-      </MemoryRouter>
+      </MemoryRouter>,
     );
     const passwordInput = screen.getByPlaceholderText('********');
 
@@ -62,17 +64,17 @@ describe('LoginPage component', () => {
     // arrange
     const mockDispatch = vi.fn();
     vi.mocked(reactRedux.useDispatch).mockReturnValue(mockDispatch);
-    
+
     render(
       <MemoryRouter>
         <LoginPage />
-      </MemoryRouter>
+      </MemoryRouter>,
     );
     const emailInput = screen.getByPlaceholderText('nama@email.com');
     await userEvent.type(emailInput, 'test@example.com');
     const passwordInput = screen.getByPlaceholderText('********');
     await userEvent.type(passwordInput, 'passwordtest');
-    
+
     const loginButton = screen.getByRole('button', { name: 'Log In' });
 
     // action

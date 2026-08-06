@@ -1,5 +1,7 @@
 import React from 'react';
-import { describe, it, expect, vi } from 'vitest';
+import {
+  describe, it, expect, vi,
+} from 'vitest';
 import { render, screen } from '@testing-library/react';
 import userEvent from '@testing-library/user-event';
 import ThreadInput from './ThreadInput';
@@ -55,13 +57,13 @@ describe('ThreadInput component', () => {
     // arrange
     const mockAddThread = vi.fn();
     render(<ThreadInput addThread={mockAddThread} />);
-    
+
     const titleInput = screen.getByPlaceholderText('Judul thread');
     await userEvent.type(titleInput, 'Judul Test');
-    
+
     const bodyInput = screen.getByPlaceholderText('Apa yang ingin Anda diskusikan?');
     await userEvent.type(bodyInput, 'Isi Test');
-    
+
     const submitButton = screen.getByRole('button', { name: 'Buat Thread' });
 
     // action

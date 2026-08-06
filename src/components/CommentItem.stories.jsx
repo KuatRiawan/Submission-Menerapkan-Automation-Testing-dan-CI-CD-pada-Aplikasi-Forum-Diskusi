@@ -17,7 +17,9 @@ export default {
   },
 };
 
-const Template = (args) => <CommentItem {...args} />;
+function Template(args) {
+  return <CommentItem {...args} />;
+}
 
 export const Default = Template.bind({});
 Default.args = {

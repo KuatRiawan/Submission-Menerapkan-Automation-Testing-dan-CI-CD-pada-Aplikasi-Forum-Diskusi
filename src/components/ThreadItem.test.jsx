@@ -1,5 +1,7 @@
 import React from 'react';
-import { describe, it, expect, vi } from 'vitest';
+import {
+  describe, it, expect, vi,
+} from 'vitest';
 import { render, screen } from '@testing-library/react';
 import userEvent from '@testing-library/user-event';
 import { MemoryRouter } from 'react-router-dom';
@@ -36,7 +38,7 @@ describe('ThreadItem component', () => {
     render(
       <MemoryRouter>
         <ThreadItem {...fakeThread} authUser="user-2" upvote={() => {}} downvote={() => {}} />
-      </MemoryRouter>
+      </MemoryRouter>,
     );
 
     // assert
@@ -52,10 +54,10 @@ describe('ThreadItem component', () => {
     render(
       <MemoryRouter>
         <ThreadItem {...fakeThread} authUser="user-2" upvote={mockUpvote} downvote={() => {}} />
-      </MemoryRouter>
+      </MemoryRouter>,
     );
     // Find the button inside .thread-actions with upvote class
-    // We can find by selecting the button that has the upvote icon, 
+    // We can find by selecting the button that has the upvote icon,
     // but a safer way is to find the button where we passed the click handler
     const buttons = screen.getAllByRole('button');
     const upvoteButton = buttons[0]; // the first button is upvote in ThreadItem
@@ -73,7 +75,7 @@ describe('ThreadItem component', () => {
     render(
       <MemoryRouter>
         <ThreadItem {...fakeThread} authUser="user-2" upvote={() => {}} downvote={mockDownvote} />
-      </MemoryRouter>
+      </MemoryRouter>,
     );
     const buttons = screen.getAllByRole('button');
     const downvoteButton = buttons[1]; // the second button is downvote

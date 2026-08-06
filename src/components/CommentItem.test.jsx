@@ -1,5 +1,7 @@
 import React from 'react';
-import { describe, it, expect, vi } from 'vitest';
+import {
+  describe, it, expect, vi,
+} from 'vitest';
 import { render, screen } from '@testing-library/react';
 import userEvent from '@testing-library/user-event';
 import CommentItem from './CommentItem';
@@ -34,7 +36,7 @@ describe('CommentItem component', () => {
         authUser="user-2"
         upvoteComment={() => {}}
         downvoteComment={() => {}}
-      />
+      />,
     );
 
     // assert
@@ -51,7 +53,7 @@ describe('CommentItem component', () => {
         authUser="user-2"
         upvoteComment={mockUpvoteComment}
         downvoteComment={() => {}}
-      />
+      />,
     );
     const buttons = screen.getAllByRole('button');
     const upvoteButton = buttons[0]; // first button
