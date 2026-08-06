@@ -6,7 +6,7 @@
   "scripts": {
     "dev": "vite",
     "build": "vite build",
-    "lint": "ESLINT_USE_FLAT_CONFIG=false eslint src/**/*.{js,jsx} --no-error-on-unmatched-pattern",
+    "lint": "ESLINT_USE_FLAT_CONFIG=false eslint src --ext .js,.jsx",
     "preview": "vite preview",
     "test": "vitest run",
     "e2e": "cypress run",

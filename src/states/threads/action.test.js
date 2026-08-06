@@ -17,7 +17,7 @@ import {
  * - asyncAddThread thunk
  *  - should dispatch action correctly when data fetching success
  *  - should dispatch action and call alert correctly when data fetching failed
- * 
+ *
  * - asyncToggleUpVoteThread thunk
  *  - should dispatch action correctly when upvote success
  *  - should dispatch action and call alert correctly when upvote failed (rollback vote)

@@ -9,7 +9,8 @@ import { ActionType } from './action';
  *  - should return the initial state when given by unknown action
  *  - should return the threads when given by RECEIVE_THREADS action
  *  - should return the threads with the new thread when given by ADD_THREAD action
- *  - should return the threads with the toggled upvote thread when given by TOGGLE_UPVOTE_THREAD action
+ *  - should return the threads with the toggled upvote thread
+ *    when given by TOGGLE_UPVOTE_THREAD action
  *
  */
 
@@ -105,7 +106,8 @@ describe('threadsReducer function', () => {
     expect(nextState).toEqual([action.payload.thread, ...initialState]);
   });
 
-  it('should return the threads with the toggled upvote thread when given by TOGGLE_UPVOTE_THREAD action', () => {
+  it('should return the threads with the toggled upvote thread '
+    + 'when given by TOGGLE_UPVOTE_THREAD action', () => {
     // arrange
     const initialState = [
       {
