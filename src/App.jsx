@@ -1,7 +1,7 @@
-//import React, { useEffect } from 'react';
-//import { Routes, Route } from 'react-router-dom';
-//import { useSelector, useDispatch } from 'react-redux';
-//import loadingBarPkg from 'react-redux-loading-bar';
+import React, { useEffect } from 'react';
+import { Routes, Route } from 'react-router-dom';
+import { useSelector, useDispatch } from 'react-redux';
+import loadingBarPkg from 'react-redux-loading-bar';
 
 import Navigation from './components/Navigation';
 import HomePage from './pages/HomePage';
